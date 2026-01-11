@@ -1,0 +1,42 @@
+# 编译生成的文件
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# 依赖文件
+*.d
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 静态库
+*.a
+*.lib
+
+# 调试文件
+*.pdb
+*.idb
+*.ilk
+*.db
+
+# 构建目录
+build/
+Debug/
+Release/
+CMakeFiles/
+
+# CMake生成的文件
+CMakeCache.txt
+CMakeUserPresets.json
+cmake_install.cmake
+Makefile
+cmake-build-*/
+
+# 编辑器文件
+.vscode/
+*.code-workspace
+
+
